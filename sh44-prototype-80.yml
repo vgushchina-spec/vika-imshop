@@ -1,0 +1,1878 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-11-26 17:24">
+  <shop>
+    <name>Серебряный Дом</name>
+    <company>Серебряный Дом</company>
+    <url>https://sh44.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Кольца</category>
+      <category id="2">Серьги</category>
+      <category id="3">Браслеты</category>
+      <category id="4">Цепи и шнурки</category>
+      <category id="5">Подвески</category>
+      <category id="6">Колье</category>
+      <category id="7">Православные украшения</category>
+      <category id="8">Детские украшения</category>
+    </categories>
+    <offers>
+      <offer id="8136816" group_id="4591807" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-237oks-100-oksid</url>
+        <price>1090.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033448.webp?v=1788602408666397800-1793093946378519963-32198</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035240.webp?v=1790848827696753100-1793093947014531787-37452</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035241.webp?v=1790848828369367300-1793093947015531806-26388</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035242.webp?v=1790848829037600900-1793093947015531806-25080</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035243.webp?v=1790848829706115000-1793093947015531806-25408</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035244.webp?v=1790848830410542400-1793093947016531825-46876</picture>
+        <name>Кольцо православное из серебра с фианитом, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-237окс.-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">1 Фианит бесцвет.Круг 4 0,410Ct</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">16</param>
+        <param name="Вес" unit="г">1.2200</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: 1 Фианит бесцвет.Круг 4 0,410Ct; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 16; Вес: 1.2200</description>
+      </offer>
+      <offer id="8136257" group_id="4591728" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-134r-107-rodij</url>
+        <price>1720.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031421.webp?v=1786788006896786100-1793093945529504174-34982</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035224.webp?v=1790848816262371000-1793093947009531695-123472</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035225.webp?v=1790848816970002400-1793093947009531695-27298</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035226.webp?v=1790848817722023400-1793093947010531713-58354</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035227.webp?v=1790848818385456500-1793093947010531713-31522</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035228.webp?v=1790848819038243500-1793093947010531713-30198</picture>
+        <name>Кольцо православное из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-134р-107</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">7 Фианит Круг цв.Сапфир 0.174Сt, 8 Фианит Круг Бесцвет. 0.135Сt</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">15</param>
+        <param name="Вес" unit="г">1.4500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 7 Фианит Круг цв.Сапфир 0.174Сt, 8 Фианит Круг Бесцвет. 0.135Сt; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 15; Вес: 1.4500</description>
+      </offer>
+      <offer id="8136371" group_id="4591739" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-134z-100-zolochenie</url>
+        <price>1820.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033974.webp?v=1787346007862891900-1793093946553523216-43252</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034795.webp?v=1789552865726233900-1793093946856528850-25788</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034796.webp?v=1789552866438778400-1793093946856528850-27008</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034797.webp?v=1789552867169602200-1793093946857528868-31114</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034798.webp?v=1789552867887932900-1793093946857528868-25870</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034799.webp?v=1789552868701091700-1793093946857528868-83960</picture>
+        <name>Кольцо православное из серебра с фианитом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-134з-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">1 Фианит Круг 2 Бесцвет. 0.063Ct, 14 Фианит Круг 1.25 Бесцвет. 0.236Ct</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">15</param>
+        <param name="Вес" unit="г">1.5700</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 1 Фианит Круг 2 Бесцвет. 0.063Ct, 14 Фианит Круг 1.25 Бесцвет. 0.236Ct; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 15; Вес: 1.5700</description>
+      </offer>
+      <offer id="8133511" group_id="4591116" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-236z-100-zolochenie</url>
+        <price>1170.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032879.webp?v=1784581258084329600-1793093946163515965-39194</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033086.webp?v=1784800814270889300-1793093946240517397-21924</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033087.webp?v=1784800814933399800-1793093946241517416-22474</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033088.webp?v=1784800815575378300-1793093946241517416-15674</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033089.webp?v=1784800816216455000-1793093946241517416-18484</picture>
+        <name>Кольцо православное из серебра с фианитом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-236з-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">1 Фианит Груша 5*3 0.300Ct</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">15</param>
+        <param name="Вес" unit="г">1.0400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 1 Фианит Груша 5*3 0.300Ct; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 15; Вес: 1.0400</description>
+      </offer>
+      <offer id="8134888" group_id="4591364" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-pch-181r-100-rodij</url>
+        <price>4360.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029000.webp?v=1783717207391781200-1793093944599486873-32316</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035084.webp?v=1790244101252471500-1793093946960530784-49282</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035085.webp?v=1790244101821007900-1793093946961530802-30978</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035086.webp?v=1790244102405618600-1793093946961530802-22312</picture>
+        <name>Кольцо-печатка из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>Пч-181р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Фианит Круг 4.5 0.628Ct</param>
+        <param name="Раздел на сайте">Мужское</param>
+        <param name="Подкатегория на сайте">Печатки мужские</param>
+        <param name="Размер">20,5</param>
+        <param name="Вес" unit="г">3.9900</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Фианит Круг 4.5 0.628Ct; Раздел на сайте: Мужское; Подкатегория на сайте: Печатки мужские; Размер: 20,5; Вес: 3.9900</description>
+      </offer>
+      <offer id="8136679" group_id="4591772" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-tsk-0039z-117-zolochenie</url>
+        <price>4270.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034602.webp?v=1788987634362676800-1793093946789527604-46238</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035064.webp?v=1790244089390233500-1793093946955530691-22980</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035065.webp?v=1790244089961791500-1793093946955530691-33200</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035066.webp?v=1790244090500762000-1793093946955530691-16008</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035067.webp?v=1790244091080072400-1793093946955530691-17356</picture>
+        <name>Кольцо православное из серебра с фианитом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ЦК-0039з-117</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">1 Фианит Квадрат 8*8 цв.Черный 1.717Ct</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">18,5</param>
+        <param name="Вес" unit="г">3.4000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 1 Фианит Квадрат 8*8 цв.Черный 1.717Ct; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 18,5; Вес: 3.4000</description>
+      </offer>
+      <offer id="8135959" group_id="4591678" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-k-1953r-100-rodij</url>
+        <price>2280.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034585.webp?v=1788987625026930900-1793093946783527493-34036</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034580.webp?v=1788987621979270400-1793093946780527437-32088</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034581.webp?v=1788987622741330500-1793093946782527474-35110</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034582.webp?v=1788987623430674200-1793093946782527474-20892</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034583.webp?v=1788987624106723600-1793093946782527474-26004</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034584.webp?v=1788987624880182500-1793093946782527474-51698</picture>
+        <name>Кольцо из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-1953р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Фианит Октагон 9*7 Бесцвет.</param>
+        <param name="Раздел на сайте">Кольца</param>
+        <param name="Подкатегория на сайте">Кольца с вставками</param>
+        <param name="Размер">17</param>
+        <param name="Вес" unit="г">2.4000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Фианит Октагон 9*7 Бесцвет.; Раздел на сайте: Кольца; Подкатегория на сайте: Кольца с вставками; Размер: 17; Вес: 2.4000</description>
+      </offer>
+      <offer id="8137398" group_id="4591952" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-tsk-0067az-zolochenie</url>
+        <price>1920.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035198.webp?v=1790802011407382300-1793093947001531546-34988</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036394.webp?v=1793613637110100300-1793861430581675321-29282</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036395.webp?v=1793613637826182100-1793861430581675321-48004</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036396.webp?v=1793613638526322600-1793861430581675321-28192</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036397.webp?v=1793613639225927000-1793861430581675321-35470</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036398.webp?v=1793613639915245200-1793861430582675337-27056</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036399.webp?v=1793613640602923800-1793861430582675337-28638</picture>
+        <name>Кольцо православное из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ЦК-0067Аз</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">16</param>
+        <param name="Вес" unit="г">1.3000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 16; Вес: 1.3000</description>
+      </offer>
+      <offer id="8136442" group_id="4591004" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-022a1z-zolochenie</url>
+        <price>2150.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033828.webp?v=1786788042258783200-1793093946498522194-39952</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034959.webp?v=1790244011407766900-1793093946914529928-37654</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034960.webp?v=1790244012005144500-1793093946915529947-21778</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034961.webp?v=1790244012524765200-1793093946915529947-17948</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034962.webp?v=1790244013136012300-1793093946915529947-18972</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034963.webp?v=1790244013713917400-1793093946915529947-19040</picture>
+        <name>Кольцо православное из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-022А1з</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">18,5</param>
+        <param name="Вес" unit="г">1.9800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 18,5; Вес: 1.9800</description>
+      </offer>
+      <offer id="8128956" group_id="4590307" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-141z-201-zolochenie</url>
+        <price>1340.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027720.webp?v=1773050414666806200-1793093944112477812-29830</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029571.webp?v=1777370435674267200-1793093944827491116-22366</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029572.webp?v=1777370436250992500-1793093944828491134-76344</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029573.webp?v=1777370436747675000-1793093944828491134-23964</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029574.webp?v=1777370437362525600-1793093944828491134-85922</picture>
+        <name>Кольцо православное из серебра с плавленным кварцем, фианитом, кварцем и топазом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-141з-201</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">1 Кварц пл. Овал Кабошон 6.0*4.0 топаз 0.372Ct, 6 Фианит Круг 1,0 0.054Ct</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">16,5</param>
+        <param name="Вес" unit="г">1.2600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 1 Кварц пл. Овал Кабошон 6.0*4.0 топаз 0.372Ct, 6 Фианит Круг 1,0 0.054Ct; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 16,5; Вес: 1.2600</description>
+      </offer>
+      <offer id="8136808" group_id="4591805" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-s-292812r-100-rodij</url>
+        <price>5400.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034666.webp?v=1789160424607244700-1793093946811528013-50196</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034663.webp?v=1789160422903200500-1793093946809527976-79762</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034664.webp?v=1789160423681011200-1793093946810527995-61294</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034665.webp?v=1789160424449555900-1793093946810527995-49684</picture>
+        <name>Серьги из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2928/12р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">192 Фианит Круг 1 Бесцвет.</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">1.6900</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 192 Фианит Круг 1 Бесцвет.; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 1.6900</description>
+      </offer>
+      <offer id="8134750" group_id="4591333" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-02-0175r-100-rodij</url>
+        <price>2840.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029605.webp?v=1785492006290639100-1793093944838491320-20826</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035435.webp?v=1791406881106669000-1793093947087533144-62072</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035436.webp?v=1791406881928146800-1793093947088533163-72522</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035437.webp?v=1791406882679463600-1793093947089533181-59468</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035438.webp?v=1791406883460077000-1793093947089533181-47028</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035439.webp?v=1791406884248273000-1793093947089533181-55504</picture>
+        <name>Серьги из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>02-0175р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">16 Фианит бесцвет.Маркиз 4*2;Круг 2,5,1</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">2.1800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 16 Фианит бесцвет.Маркиз 4*2;Круг 2,5,1; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 2.1800</description>
+      </offer>
+      <offer id="8132569" group_id="4590966" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-s-2918r-08-rodij</url>
+        <price>3830.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031026.webp?v=1780048841792348400-1793093945347500789-12950</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032249.webp?v=1782727206503800800-1793093945865510424-61938</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032250.webp?v=1782727207259137700-1793093945865510424-52518</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032251.webp?v=1782727208062378900-1793093945866510442-77828</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032252.webp?v=1782727208790177800-1793093945867510461-52716</picture>
+        <name>Серьги из серебра с с агатом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2918р-08</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">2 Агат Овал Зелёный  9*7</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">2.7700</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 2 Агат Овал Зелёный  9*7; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 2.7700</description>
+      </offer>
+      <offer id="8136021" group_id="4591686" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-pusetyi-s-2991r-037-rodij</url>
+        <price>2490.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033432.webp?v=1787950805726188300-1793093946373519870-15762</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035024.webp?v=1790244058766847000-1793093946940530412-66284</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035025.webp?v=1790244059559103100-1793093946940530412-87974</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035026.webp?v=1790244060352222700-1793093946941530430-61958</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035027.webp?v=1790244061192406500-1793093946941530430-60584</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035028.webp?v=1790244061997215900-1793093946942530449-62264</picture>
+        <name>Серьги-пусеты из серебра с ониксом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2991р-037</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">2 Оникс Клевер Черный  8*8 1,900Ct</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги-пусеты</param>
+        <param name="Вес" unit="г">1.8600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 2 Оникс Клевер Черный  8*8 1,900Ct; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги-пусеты; Вес: 1.8600</description>
+      </offer>
+      <offer id="8132271" group_id="4590907" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50221cher-100-rodijemal</url>
+        <price>3800.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029068.webp?v=1778792405353766300-1793093944626487376-27206</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034977.webp?v=1790244024351895600-1793093946920530040-96122</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034978.webp?v=1790244025077057600-1793093946921530058-35460</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034979.webp?v=1790244025873968000-1793093946921530058-100764</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034980.webp?v=1790244026713265600-1793093946921530058-67650</picture>
+        <name>Серьги из серебра с фианитом, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50221чэр-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">56 Фианит Круг 1,0 0.504Ct</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">2.1800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: 56 Фианит Круг 1,0 0.504Ct; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 2.1800</description>
+      </offer>
+      <offer id="8136193" group_id="4591708" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-s-2989z-037-zolochenie</url>
+        <price>3290.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033430.webp?v=1787392805976889100-1793093946372519851-26826</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035165.webp?v=1790589627201498000-1793093946989531323-80980</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035166.webp?v=1790589628006056800-1793093946990531341-100952</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035167.webp?v=1790589628714985100-1793093946990531341-55670</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035168.webp?v=1790589629514102100-1793093946990531341-85200</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035169.webp?v=1790589630266994700-1793093946991531360-50740</picture>
+        <name>Серьги из серебра с ониксом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2989з-037</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">2 Оникс Клевер Черный  12*12 4,440Ct</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">2.9600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 2 Оникс Клевер Черный  12*12 4,440Ct; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 2.9600</description>
+      </offer>
+      <offer id="8136020" group_id="4591685" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-s-2989r-037-rodij</url>
+        <price>3280.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033429.webp?v=1790589607690980900-1793093946372519851-24174</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035170.webp?v=1790589630947576700-1793093946991531360-34338</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035171.webp?v=1790589631661268300-1793093946991531360-67668</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035172.webp?v=1790589632415329000-1793093946991531360-64232</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035173.webp?v=1790589633087030800-1793093946992531378-37518</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035174.webp?v=1790589633863976800-1793093946992531378-52942</picture>
+        <name>Серьги из серебра с ониксом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2989р-037</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">2 Оникс Клевер Черный  12*12 4,440Ct</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">3.0100</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 2 Оникс Клевер Черный  12*12 4,440Ct; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 3.0100</description>
+      </offer>
+      <offer id="8136216" group_id="4591711" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-s-2992zr-100-zolochenierodij</url>
+        <price>4230.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034480.webp?v=1788602445608694600-1793093946740526693-40726</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035757.webp?v=1792530010583307600-1793093947204535319-186126</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035758.webp?v=1792530011223855100-1793093947204535319-110844</picture>
+        <name>Серьги из серебра с фианитом, золочение/родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2992зр-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/родий</param>
+        <param name="Вставка">2 Фианит Круг бесцвет.  3,0</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">3.3900</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/родий; Вставка: 2 Фианит Круг бесцвет.  3,0; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 3.3900</description>
+      </offer>
+      <offer id="8135470" group_id="4591528" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-2313172r-100-rodij</url>
+        <price>5780.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034027.webp?v=1787950806334292300-1793093946574523607-52420</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034179.webp?v=1788170422172148500-1793093946629524629-35318</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034180.webp?v=1788170422944049200-1793093946629524629-70112</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034181.webp?v=1788170423695790500-1793093946630524648-29322</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034182.webp?v=1788170424498920800-1793093946630524648-64880</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034183.webp?v=1788170425257772000-1793093946631524667-54550</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034184.webp?v=1788170426079481300-1793093946631524667-79384</picture>
+        <name>Серьги из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>2313172р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">28 Фианит бесцвет.Круг 2,75 4,480Ct;40 Фианит бесцвет.Круг 1 0,360Ct</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги классические</param>
+        <param name="Вес" unit="г">4.8800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 28 Фианит бесцвет.Круг 2,75 4,480Ct;40 Фианит бесцвет.Круг 1 0,360Ct; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги классические; Вес: 4.8800</description>
+      </offer>
+      <offer id="8136713" group_id="4591790" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-prodyovki-s-2973r-100-rodij</url>
+        <price>1410.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033968.webp?v=1787306411500483800-1793093946551523179-15958</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035467.webp?v=1791453610314982800-1793093947101533404-44310</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035468.webp?v=1791453611110160100-1793093947101533404-65882</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035469.webp?v=1791453611935577100-1793093947102533423-76638</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035470.webp?v=1791453612689423400-1793093947102533423-58424</picture>
+        <name>Серьги-продёвки из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>С-2973р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">2 Фианит Круг 4 Бесцвет.</param>
+        <param name="Раздел на сайте">Серьги</param>
+        <param name="Подкатегория на сайте">Серьги-продёвки</param>
+        <param name="Вес" unit="г">0.9700</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 2 Фианит Круг 4 Бесцвет.; Раздел на сайте: Серьги; Подкатегория на сайте: Серьги-продёвки; Вес: 0.9700</description>
+      </offer>
+      <offer id="8135830" group_id="4591645" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-6110003er-rodijemal</url>
+        <price>2630.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034192.webp?v=1788296406764454200-1793093946634524722-30782</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036353.webp?v=1793613616297414000-1793861430564675057-31036</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036354.webp?v=1793613616610813900-1793861430564675057-27432</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036355.webp?v=1793613617024535100-1793861430565675073-133818</picture>
+        <name>Браслет из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>6110003эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты детские</param>
+        <param name="Размер">13-16</param>
+        <param name="Вес" unit="г">1.6700</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты детские; Размер: 13-16; Вес: 1.6700</description>
+      </offer>
+      <offer id="8135832" group_id="4591647" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-6110004er-rodijemal</url>
+        <price>2630.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034193.webp?v=1788296406899670300-1793093946634524722-30914</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036228.webp?v=1793307629671220400-1793861430511674233-99112</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036334.webp?v=1793613609622044300-1793861430557674948-24170</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036335.webp?v=1793613609937820800-1793861430557674948-30080</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036336.webp?v=1793613610302710200-1793861430557674948-61108</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036337.webp?v=1793613610655868700-1793861430558674964-48526</picture>
+        <name>Браслет из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>6110004эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты детские</param>
+        <param name="Размер">13-16</param>
+        <param name="Вес" unit="г">1.6800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты детские; Размер: 13-16; Вес: 1.6800</description>
+      </offer>
+      <offer id="8135834" group_id="4591649" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-6110006er-rodijemal</url>
+        <price>3580.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034195.webp?v=1788296407174707500-1793093946635524741-30990</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036366.webp?v=1793613621323647400-1793861430571675166-45488</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036367.webp?v=1793613621711553500-1793861430571675166-82308</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036368.webp?v=1793613622027957600-1793861430572675181-47774</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036369.webp?v=1793613622433069400-1793861430572675181-104830</picture>
+        <name>Браслет из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>6110006эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты детские</param>
+        <param name="Размер">14-17</param>
+        <param name="Вес" unit="г">2.3600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты детские; Размер: 14-17; Вес: 2.3600</description>
+      </offer>
+      <offer id="8135833" group_id="4591648" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-6110002er-rodijemal</url>
+        <price>2620.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034191.webp?v=1788296406627981300-1793093946634524722-22686</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036362.webp?v=1793613619926569200-1793861430569675135-83684</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036363.webp?v=1793613620286907800-1793861430569675135-52660</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036364.webp?v=1793613620664326300-1793861430570675150-78260</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036365.webp?v=1793613620991247100-1793861430570675150-40380</picture>
+        <name>Браслет из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>6110002эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты детские</param>
+        <param name="Размер">13-16</param>
+        <param name="Вес" unit="г">1.6600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты детские; Размер: 13-16; Вес: 1.6600</description>
+      </offer>
+      <offer id="8135091" group_id="4591425" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-shrzl-15-zolochenie-limonnoe</url>
+        <price>1230.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033396.webp?v=1785358807764478200-1793093946360519628-29640</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032845.webp?v=1784581248975972400-1793093946151515742-86042</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032846.webp?v=1784581249698387000-1793093946152515761-208048</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032847.webp?v=1784581250206890500-1793093946152515761-24416</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032848.webp?v=1784581250722584600-1793093946153515779-44772</picture>
+        <name>Браслет из серебра, золочение лимонное</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ШРзл-15</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение лимонное</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты машинной вязки</param>
+        <param name="Размер">16</param>
+        <param name="Вес" unit="г">1.0800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение лимонное; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты машинной вязки; Размер: 16; Вес: 1.0800</description>
+      </offer>
+      <offer id="8132544" group_id="4590959" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-b-4910r-100-rodij</url>
+        <price>7360.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029854.webp?v=1777975217166007700-1793093944927492977-23242</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032973.webp?v=1784714453640293500-1793093946200516653-24424</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032974.webp?v=1784714454306865200-1793093946200516653-18604</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032975.webp?v=1784714455030655600-1793093946201516672-81920</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032976.webp?v=1784714455714093400-1793093946201516672-31988</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032977.webp?v=1784714456466317800-1793093946201516672-42878</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032978.webp?v=1784714457264794800-1793093946202516690-86160</picture>
+        <name>Браслет из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>Б-4910р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">12 Фианит Овал 6.0*4.0 7.400Ct</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты с вставками</param>
+        <param name="Размер">17-21</param>
+        <param name="Вес" unit="г">7.9200</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 12 Фианит Овал 6.0*4.0 7.400Ct; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты с вставками; Размер: 17-21; Вес: 7.9200</description>
+      </offer>
+      <offer id="8123921" group_id="4584241" available="true">
+        <url>https://sh44.ru/catalog/product/shnurok-gb-001rch-rodij</url>
+        <price>850.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00015344.webp?v=1770643811174924100-1793093938535373907-12578</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019417.webp?v=1770645153892862600-1793093940230405511-178592</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019418.webp?v=1770645154332080200-1793093940233405567-160318</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019419.webp?v=1770645154801280000-1793093940234405586-210790</picture>
+        <name>Шнурок из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>Гб-001р(ч)</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты каучук, кожа, ткань</param>
+        <param name="Размер">15</param>
+        <param name="Вес" unit="г">0.5500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты каучук, кожа, ткань; Размер: 15; Вес: 0.5500</description>
+      </offer>
+      <offer id="8123004" group_id="4583914" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-yagr-90-rodij</url>
+        <price>2530.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00015555.webp?v=1770643867787620300-1793093938605375213-29514</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00015556.webp?v=1770643868006234100-1793093938605375213-27040</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016772.webp?v=1770644216444148200-1793093939130385004-97842</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016773.webp?v=1770644216943539300-1793093939131385023-48364</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016774.webp?v=1770644217425086700-1793093939131385023-43328</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016775.webp?v=1770644217956728200-1793093939132385041-33200</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016776.webp?v=1770644218465060600-1793093939132385041-23208</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016777.webp?v=1770644219001335500-1793093939132385041-32170</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022568.webp?v=1770646192514273400-1793093941883436311-33832</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022569.webp?v=1770646192824038100-1793093941883436311-30168</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022570.webp?v=1770646193125803300-1793093941884436330-19176</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022571.webp?v=1770646193462790700-1793093941884436330-40792</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022572.webp?v=1770646193801161500-1793093941885436348-36376</picture>
+        <name>Браслет из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ЯГр 90</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты машинной вязки</param>
+        <param name="Размер">15</param>
+        <param name="Вес" unit="г">3.0600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты машинной вязки; Размер: 15; Вес: 3.0600</description>
+      </offer>
+      <offer id="8135831" group_id="4591646" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-6110001er-rodijemal</url>
+        <price>2690.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034190.webp?v=1788296406499466600-1793093946633524704-30362</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036358.webp?v=1793613618438194000-1793861430567675104-59604</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036359.webp?v=1793613618804971600-1793861430567675104-54302</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036360.webp?v=1793613619200322700-1793861430568675119-87130</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036361.webp?v=1793613619549198700-1793861430568675119-57736</picture>
+        <name>Браслет из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>6110001эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты детские</param>
+        <param name="Размер">13-16</param>
+        <param name="Вес" unit="г">1.7000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты детские; Размер: 13-16; Вес: 1.7000</description>
+      </offer>
+      <offer id="8131946" group_id="4590810" available="true">
+        <url>https://sh44.ru/catalog/product/braslet-impch-100-oksid</url>
+        <price>23460.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031002.webp?v=1780048828802064800-1793093945337500603-137394</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031003.webp?v=1780048829389380700-1793093945338500622-95356</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031004.webp?v=1780048830007245100-1793093945338500622-84472</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031005.webp?v=1780048830629539800-1793093945339500640-84472</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031006.webp?v=1780048831164602600-1793093945339500640-38572</picture>
+        <name>Браслет из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ИМПч 100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Браслеты</param>
+        <param name="Подкатегория на сайте">Браслеты ручной вязки</param>
+        <param name="Размер">20</param>
+        <param name="Вес" unit="г">31.0200</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Браслеты; Подкатегория на сайте: Браслеты ручной вязки; Размер: 20; Вес: 31.0200</description>
+      </offer>
+      <offer id="8137841" group_id="4592130" available="true">
+        <url>https://sh44.ru/catalog/product/none-dhx9</url>
+        <price>3850.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035591.webp?v=1791799207963046200-1793093947147534259-140134</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035592.webp?v=1791799208498621300-1793093947147534259-31802</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035593.webp?v=1791799209064142400-1793093947148534278-56070</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035594.webp?v=1791799209550666600-1793093947148534278-32568</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035595.webp?v=1791799210056027700-1793093947148534278-17266</picture>
+        <name>Цепь из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ШРз-15/35/3</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">40</param>
+        <param name="Вес" unit="г">4.9000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 40; Вес: 4.9000</description>
+      </offer>
+      <offer id="8133003" group_id="4591042" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-ksr-403-rodij</url>
+        <price>3220.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031670.webp?v=1781517616797128000-1793093945652506462-31714</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031628.webp?v=1781258433557029400-1793093945633506109-111078</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031629.webp?v=1781517605269796000-1793093945634506127-20522</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031668.webp?v=1781517616143477700-1793093945651506443-55938</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031669.webp?v=1781517616643854800-1793093945652506462-24258</picture>
+        <name>Цепь из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>КСр-40/3</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">40</param>
+        <param name="Вес" unit="г">4.2800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 40; Вес: 4.2800</description>
+      </offer>
+      <offer id="8167567" group_id="4591335" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-shrr-15353-rodij</url>
+        <price>3240.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032612.webp?v=1783504897267481700-1793093946055513957-25342</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032608.webp?v=1783504895601610100-1793093946054513939-54476</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032609.webp?v=1783504896144000100-1793093946055513957-57366</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032610.webp?v=1783504896652939500-1793093946055513957-31312</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032611.webp?v=1783504897145034500-1793093946055513957-16836</picture>
+        <name>Цепь из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ШРр-15/35/3</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">35</param>
+        <param name="Вес" unit="г">4.1600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 35; Вес: 4.1600</description>
+      </offer>
+      <offer id="8112441" group_id="4580553" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-rgr-40-rodij</url>
+        <price>1980.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00009050.webp?v=1770642983878453700-1793093936421334461-38910</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00004013.webp?v=1770642296853160100-1793093934923306490-40254</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00010042.webp?v=1770643103742390000-1793093936760340789-33588</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00024023.webp?v=1770646513716125400-1793093942537448491-22790</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00024024.webp?v=1770646513909488900-1793093942537448491-38292</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00024025.webp?v=1770646514107673100-1793093942538448510-45792</picture>
+        <name>Цепь из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>РГр-40</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">35</param>
+        <param name="Вес" unit="г">2.5000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 35; Вес: 2.5000</description>
+      </offer>
+      <offer id="8167247" group_id="4577118" available="true">
+        <url>https://sh44.ru/catalog/product/shnurok-gshn-001rch-rodij</url>
+        <price>1200.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017143.webp?v=1770644341523670800-1793093939261387446-20790</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017144.webp?v=1770644341651098300-1793093939261387446-11150</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017365.webp?v=1770644402600984400-1793093939338388882-49700</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017366.webp?v=1770644403109436800-1793093939338388882-51710</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017367.webp?v=1770644403613730100-1793093939339388901-48594</picture>
+        <name>Шнурок из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>Гшн-001р(ч)</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Шнурки, гайтаны</param>
+        <param name="Размер">40</param>
+        <param name="Вес" unit="г">0.5500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Шнурки, гайтаны; Размер: 40; Вес: 0.5500</description>
+      </offer>
+      <offer id="8129499" group_id="4580329" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-yagz-50-zolochenie</url>
+        <price>1600.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00016282.webp?v=1770644071289060400-1793093938942381499-15464</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019584.webp?v=1770645225161803000-1793093940345407654-135942</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019585.webp?v=1770645225815964100-1793093940346407673-167020</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019586.webp?v=1770645226453906300-1793093940347407692-138210</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019587.webp?v=1770645227084996600-1793093940348407710-123026</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019588.webp?v=1770645227688952300-1793093940349407729-116114</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019589.webp?v=1770645228288899000-1793093940350407748-102630</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019590.webp?v=1770645228844189200-1793093940351407766-63604</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019591.webp?v=1770645229495852500-1793093940352407785-166810</picture>
+        <name>Цепь из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ЯГз-50</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">35</param>
+        <param name="Вес" unit="г">1.9000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 35; Вес: 1.9000</description>
+      </offer>
+      <offer id="8134130" group_id="4591143" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-bgr-806-rodij</url>
+        <price>12740.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031679.webp?v=1781517621653408900-1793093945654506499-56424</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031675.webp?v=1781517619477395100-1793093945653506481-35196</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031676.webp?v=1781517620146717600-1793093945653506481-36978</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031677.webp?v=1781517620850797400-1793093945654506499-45014</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031678.webp?v=1781517621500833600-1793093945654506499-34254</picture>
+        <name>Цепь из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГр-80/6</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи ручной вязки</param>
+        <param name="Размер">50</param>
+        <param name="Вес" unit="г">18.7200</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи ручной вязки; Размер: 50; Вес: 18.7200</description>
+      </offer>
+      <offer id="8133190" group_id="4591064" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-ksz-403-zolochenie</url>
+        <price>3430.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031667.webp?v=1781517615619145700-1793093945650506425-38532</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031630.webp?v=1781258434673351200-1793093945635506146-127700</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031631.webp?v=1781517605875561100-1793093945635506146-77494</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031632.webp?v=1781517606395681300-1793093945636506164-33000</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031665.webp?v=1781517614922411700-1793093945650506425-75216</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031666.webp?v=1781517615457291600-1793093945650506425-38794</picture>
+        <name>Цепь из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>КСз-40/3</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">40</param>
+        <param name="Вес" unit="г">4.4200</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 40; Вес: 4.4200</description>
+      </offer>
+      <offer id="8106343" group_id="4588427" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-bgpz-40-zolochenie</url>
+        <price>3960.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00026369.webp?v=1770647146988046100-1793093943451465508-45552</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00026370.webp?v=1770647147169119700-1793093943451465508-42238</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027796.webp?v=1773223222423108500-1793093944150478519-56996</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027797.webp?v=1773223222924682700-1793093944151478537-64530</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027798.webp?v=1773223223378612000-1793093944151478537-28982</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027799.webp?v=1773223223924322500-1793093944151478537-64370</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027800.webp?v=1773223224424771800-1793093944152478556-43106</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00027801.webp?v=1773223224935755200-1793093944152478556-61418</picture>
+        <name>Цепь из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГПз-40</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи ручной вязки</param>
+        <param name="Размер">40</param>
+        <param name="Вес" unit="г">4.6400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи ручной вязки; Размер: 40; Вес: 4.6400</description>
+      </offer>
+      <offer id="8112274" group_id="4580518" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-ngr-50-rodij</url>
+        <price>3190.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013655.webp?v=1770643580523590700-1793093938004364003-43116</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00003983.webp?v=1770642293537309000-1793093934915306340-22884</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013656.webp?v=1770643580671068000-1793093938005364022-38164</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013657.webp?v=1770643580848983800-1793093938006364040-33108</picture>
+        <name>Цепь из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>НГр-50</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Цепи и шнурки</param>
+        <param name="Подкатегория на сайте">Цепи машинной вязки</param>
+        <param name="Размер">40</param>
+        <param name="Вес" unit="г">4.2600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Цепи и шнурки; Подкатегория на сайте: Цепи машинной вязки; Размер: 40; Вес: 4.2600</description>
+      </offer>
+      <offer id="8136823" group_id="4591812" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3951r-100-017-rodij</url>
+        <price>1380.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034186.webp?v=1788296405970034700-1793093946632524685-16156</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036546.webp?v=1793998812121920100-1793998824877346327-70292</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036547.webp?v=1793998812931949100-1793998824857346096-76994</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036548.webp?v=1793998813668025100-1793998823935335485-58122</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036549.webp?v=1793998814472664200-1793998824340340146-84108</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036550.webp?v=1793998815170105300-1793998824308339778-46354</picture>
+        <name>Подвеска из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3951р-100-017</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Фианит Круг 2 Бесцвет., 7 Шпинель Черная Круг 1.25 0.084Ct</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески с вставками</param>
+        <param name="Вес" unit="г">0.8800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Фианит Круг 2 Бесцвет., 7 Шпинель Черная Круг 1.25 0.084Ct; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески с вставками; Вес: 0.8800</description>
+      </offer>
+      <offer id="8136697" group_id="4591780" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3985zr-v-zolochenierodij</url>
+        <price>1560.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034579.webp?v=1788987621265085800-1793093946780527437-56544</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036114.webp?v=1792836037759411500-1793093947360538218-56296</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036115.webp?v=1792836038553321900-1793093947360538218-57616</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036116.webp?v=1792836039415796700-1793093947360538218-83722</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036117.webp?v=1792836040117912000-1793093947361538236-51916</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036118.webp?v=1792836040809148100-1793093947361538236-43466</picture>
+        <name>Подвеска из серебра, золочение/родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3985зр-В</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески без вставок</param>
+        <param name="Вес" unit="г">0.9900</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/родий; Вставка: Без вставок; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески без вставок; Вес: 0.9900</description>
+      </offer>
+      <offer id="8136698" group_id="4591781" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3985zr-e-zolochenierodij</url>
+        <price>1620.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034518.webp?v=1788901207984031400-1793093946754526953-52192</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036410.webp?v=1793613648812699600-1793861430586675399-71442</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036411.webp?v=1793613649599089000-1793861430586675399-91990</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036412.webp?v=1793613650485401900-1793861430587675414-167182</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036413.webp?v=1793613651224408500-1793861430587675414-84132</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036414.webp?v=1793613651883589200-1793861430588675430-24630</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036415.webp?v=1793613652574664800-1793861430588675430-31254</picture>
+        <name>Подвеска из серебра, золочение/родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3985зр-Е</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески без вставок</param>
+        <param name="Вес" unit="г">0.9900</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/родий; Вставка: Без вставок; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески без вставок; Вес: 0.9900</description>
+      </offer>
+      <offer id="8136694" group_id="4591777" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3984zr-v-zolochenierodij</url>
+        <price>1240.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034578.webp?v=1788987621114401500-1793093946780527437-39278</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036319.webp?v=1793354465543610000-1793861430551674855-63942</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036320.webp?v=1793354466293388500-1793861430551674855-69448</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036321.webp?v=1793354467161255000-1793861430551674855-120146</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036322.webp?v=1793354467890075000-1793861430552674870-73696</picture>
+        <name>Подвеска из серебра, золочение/родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3984зр-В</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески без вставок</param>
+        <param name="Вес" unit="г">0.7400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/родий; Вставка: Без вставок; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески без вставок; Вес: 0.7400</description>
+      </offer>
+      <offer id="8133119" group_id="4591054" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-03-0175r-100-rodij</url>
+        <price>1180.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033312.webp?v=1785186007807824900-1793093946328519033-8784</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035430.webp?v=1791406877028791100-1793093947085533107-48638</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035431.webp?v=1791406877926205500-1793093947086533126-130062</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035432.webp?v=1791406878673071000-1793093947086533126-25044</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035433.webp?v=1791406879492785300-1793093947087533144-72522</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035434.webp?v=1791406880300869400-1793093947087533144-62072</picture>
+        <name>Подвеска из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>03-0175р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">8 Фианит бесцвет.Маркиз 4*2;Круг 2,5,1</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески с вставками</param>
+        <param name="Вес" unit="г">0.6400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 8 Фианит бесцвет.Маркиз 4*2;Круг 2,5,1; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески с вставками; Вес: 0.6400</description>
+      </offer>
+      <offer id="8135922" group_id="4591665" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3951z-100-zolochenie</url>
+        <price>1490.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034187.webp?v=1788296406083745400-1793093946632524685-20628</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036580.webp?v=1793998833896242200-1793998843633562677-85764</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036581.webp?v=1793998834689973800-1793998843809564712-74432</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036582.webp?v=1793998835524943600-1793998843846565139-129704</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036583.webp?v=1793998836297478100-1793998843770564261-33060</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036584.webp?v=1793998837115006000-1793998853856680982-97318</picture>
+        <name>Подвеска из серебра с фианитом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3951з-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">8 Фианит Круг 1.75; 1,25 Бесцвет.</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески с вставками</param>
+        <param name="Вес" unit="г">0.8800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 8 Фианит Круг 1.75; 1,25 Бесцвет.; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески с вставками; Вес: 0.8800</description>
+      </offer>
+      <offer id="8135203" group_id="4591445" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3989r-037-rodij</url>
+        <price>1640.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032628.webp?v=1783677607349383000-1793093946062514087-13294</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035152.webp?v=1790589617559774800-1793093946984531230-83976</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035153.webp?v=1790589618285130200-1793093946984531230-43520</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035154.webp?v=1790589618991992400-1793093946985531248-29894</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035155.webp?v=1790589619766111600-1793093946985531248-54886</picture>
+        <name>Подвеска из серебра с ониксом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3989р-037</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Оникс Клевер Черный  12*12 2,220Ct</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески с вставками</param>
+        <param name="Вес" unit="г">1.3500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Оникс Клевер Черный  12*12 2,220Ct; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески с вставками; Вес: 1.3500</description>
+      </offer>
+      <offer id="8109780" group_id="4579560" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-3-535oks-100</url>
+        <price>1610.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00002326.webp?v=1770642102512129300-1793093934426297205-11798</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00002132.webp?v=1770642075130520500-1793093934360295972-9200</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00002327.webp?v=1770642102657283300-1793093934426297205-11798</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00008391.webp?v=1770642900503771600-1793093936214330597-9200</picture>
+        <name>Подвеска православная из серебра с фианитом, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>3-535окс.-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">1 Фианит Круг 1,25 0,016Ct</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Подвески православные</param>
+        <param name="Вес" unit="г">1.6600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: 1 Фианит Круг 1,25 0,016Ct; Раздел на сайте: Православное; Подкатегория на сайте: Подвески православные; Вес: 1.6600</description>
+      </offer>
+      <offer id="8135116" group_id="4591431" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3991r-037-rodij</url>
+        <price>1430.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032629.webp?v=1783677607458402600-1793093946062514087-13698</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035036.webp?v=1790244068184832500-1793093946944530486-39634</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035037.webp?v=1790244068827699500-1793093946945530505-33028</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035038.webp?v=1790244069558594100-1793093946945530505-23468</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035039.webp?v=1790244070375302000-1793093946945530505-62264</picture>
+        <name>Подвеска из серебра с ониксом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3991р-037</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Оникс Клевер Черный  8*8 0,950Ct</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески с вставками</param>
+        <param name="Вес" unit="г">0.8800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Оникс Клевер Черный  8*8 0,950Ct; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески с вставками; Вес: 0.8800</description>
+      </offer>
+      <offer id="8135202" group_id="4591444" available="true">
+        <url>https://sh44.ru/catalog/product/podveska-p-3909r-100-rodij</url>
+        <price>2200.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00029078.webp?v=1788469205962161300-1793093944630487450-32858</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034397.webp?v=1788469329444262900-1793093946709526117-36636</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034398.webp?v=1788469330173083000-1793093946709526117-34024</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034399.webp?v=1788469330864045500-1793093946709526117-29056</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034400.webp?v=1788469331632979800-1793093946710526135-56626</picture>
+        <name>Подвеска из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>П-3909р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Фианит Круг бесцв. 4,0, 26 Фианит Круг бесцв. 1,25</param>
+        <param name="Раздел на сайте">Подвески</param>
+        <param name="Подкатегория на сайте">Подвески с вставками</param>
+        <param name="Вес" unit="г">1.2700</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Фианит Круг бесцв. 4,0, 26 Фианит Круг бесцв. 1,25; Раздел на сайте: Подвески; Подкатегория на сайте: Подвески с вставками; Вес: 1.2700</description>
+      </offer>
+      <offer id="8120226" group_id="4582926" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5412r-rodij</url>
+        <price>2640.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012235.webp?v=1770643395454520500-1793093937473354095-24312</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012236.webp?v=1770643395539668300-1793093937474354114-27290</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019503.webp?v=1770645188933603600-1793093940283406499-32448</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019504.webp?v=1770645189443013800-1793093940284406517-40478</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019505.webp?v=1770645189958063000-1793093940284406517-32230</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019506.webp?v=1770645190464313100-1793093940284406517-32814</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019507.webp?v=1770645190981866400-1793093940285406536-38892</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019508.webp?v=1770645191545599000-1793093940285406536-44562</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019509.webp?v=1770645192056966100-1793093940286406555-28616</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019510.webp?v=1770645192567725600-1793093940286406555-26232</picture>
+        <name>Колье из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5412р</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье без вставок</param>
+        <param name="Размер">38-43</param>
+        <param name="Вес" unit="г">1.9800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Колье; Подкатегория на сайте: Колье без вставок; Размер: 38-43; Вес: 1.9800</description>
+      </offer>
+      <offer id="8134936" group_id="4591369" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5413z-100-zolochenie</url>
+        <price>2850.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035650.webp?v=1791838806711019300-1793093947168534649-29980</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034440.webp?v=1788602416496933900-1793093946724526396-85264</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034441.webp?v=1788602417229943400-1793093946725526414-72296</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034442.webp?v=1788602417934384100-1793093946725526414-28590</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034443.webp?v=1788602418717168900-1793093946726526433-62210</picture>
+        <name>Колье из серебра с фианитом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5413з-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">19 Фианит Круг бесцвет, 1,25 0,285Ct</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье с вставками</param>
+        <param name="Размер">38-45</param>
+        <param name="Вес" unit="г">2.1800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 19 Фианит Круг бесцвет, 1,25 0,285Ct; Раздел на сайте: Колье; Подкатегория на сайте: Колье с вставками; Размер: 38-45; Вес: 2.1800</description>
+      </offer>
+      <offer id="8123676" group_id="4584165" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5411z-100-zolochenie</url>
+        <price>3490.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00015488.webp?v=1770643844157306600-1793093938582374784-18542</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017835.webp?v=1770644550446839300-1793093939513392145-95860</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017836.webp?v=1770644550763936000-1793093939513392145-36292</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017837.webp?v=1770644551087226300-1793093939514392163-40668</picture>
+        <name>Колье из серебра с фианитом, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5411з-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">20 Фианит круг 1,25 0,300Ct</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье с вставками</param>
+        <param name="Размер">38-43</param>
+        <param name="Вес" unit="г">2.5000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: 20 Фианит круг 1,25 0,300Ct; Раздел на сайте: Колье; Подкатегория на сайте: Колье с вставками; Размер: 38-43; Вес: 2.5000</description>
+      </offer>
+      <offer id="8120223" group_id="4582925" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5411r-100-rodij</url>
+        <price>2440.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012238.webp?v=1770643395705227100-1793093937474354114-24758</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012098.webp?v=1770643381863286000-1793093937422353143-126134</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012237.webp?v=1770643395623544200-1793093937474354114-29364</picture>
+        <name>Колье из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5411р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">20 Фианит круг 1,25 0,300Ct</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье с вставками</param>
+        <param name="Вес" unit="г">1.8500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 20 Фианит круг 1,25 0,300Ct; Раздел на сайте: Колье; Подкатегория на сайте: Колье с вставками; Вес: 1.8500</description>
+      </offer>
+      <offer id="8120229" group_id="4582927" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5413r-100-rodij</url>
+        <price>2160.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012239.webp?v=1791838802396943000-1793093937475354132-23898</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00012240.webp?v=1770643395876737300-1793093937475354132-26624</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019519.webp?v=1770645197269880700-1793093940289406611-32946</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019520.webp?v=1770645197767784300-1793093940289406611-32362</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019521.webp?v=1770645198274660100-1793093940290406629-28900</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019522.webp?v=1770645198802713700-1793093940290406629-38808</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019523.webp?v=1770645199327220000-1793093940290406629-40444</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019524.webp?v=1770645199829594800-1793093940291406648-26966</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019525.webp?v=1770645200375035600-1793093940292406667-45796</picture>
+        <name>Колье из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5413р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">19 Фианит Круг 1,25 0,285Ct Бесцвет.</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье с вставками</param>
+        <param name="Размер">38-43</param>
+        <param name="Вес" unit="г">1.7200</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 19 Фианит Круг 1,25 0,285Ct Бесцвет.; Раздел на сайте: Колье; Подкатегория на сайте: Колье с вставками; Размер: 38-43; Вес: 1.7200</description>
+      </offer>
+      <offer id="8105989" group_id="4586478" available="true">
+        <url>https://sh44.ru/catalog/product/kole-74023z-zolochenie</url>
+        <price>4320.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00030426.webp?v=1778839299054958000-1793093945132496790-13794</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00025769.webp?v=1770647033171230900-1793093943224461283-44932</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031347.webp?v=1780567393643937800-1793093945488503412-51388</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031348.webp?v=1780567394221688700-1793093945488503412-106282</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031349.webp?v=1780567394820966200-1793093945489503430-109608</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031350.webp?v=1780567395343872300-1793093945490503449-52592</picture>
+        <name>Колье из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>74023з</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье без вставок</param>
+        <param name="Размер">50-55</param>
+        <param name="Вес" unit="г">3.9800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Колье; Подкатегория на сайте: Колье без вставок; Размер: 50-55; Вес: 3.9800</description>
+      </offer>
+      <offer id="8134842" group_id="4591346" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5412z-zolochenie</url>
+        <price>2460.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032996.webp?v=1784714468549398300-1793093946207516783-26704</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032992.webp?v=1784714466377534500-1793093946206516765-28012</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032993.webp?v=1784714467081685000-1793093946207516783-21286</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032994.webp?v=1784714467738242400-1793093946207516783-26428</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032995.webp?v=1784714468424818900-1793093946207516783-22160</picture>
+        <name>Колье из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5412з</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье без вставок</param>
+        <param name="Размер">38-43</param>
+        <param name="Вес" unit="г">2.0400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Колье; Подкатегория на сайте: Колье без вставок; Размер: 38-43; Вес: 2.0400</description>
+      </offer>
+      <offer id="8128992" group_id="4590322" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-597r-rodij</url>
+        <price>4100.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00028254.webp?v=1774645262167140800-1793093944308481459-9422</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031343.webp?v=1780567391583524600-1793093945486503374-44962</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031344.webp?v=1780567392109642200-1793093945486503374-52738</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031345.webp?v=1780567392620203000-1793093945487503393-33520</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031346.webp?v=1780567393113967700-1793093945487503393-23330</picture>
+        <name>Колье из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-597р</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье без вставок</param>
+        <param name="Размер">38-45</param>
+        <param name="Вес" unit="г">3.4400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Колье; Подкатегория на сайте: Колье без вставок; Размер: 38-45; Вес: 3.4400</description>
+      </offer>
+      <offer id="8133122" group_id="4582924" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5410r-rodij</url>
+        <price>2490.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00014952.webp?v=1770643756871487100-1793093938424371837-21572</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019497.webp?v=1770645185203371000-1793093940279406424-145634</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019498.webp?v=1770645185885331300-1793093940280406443-189570</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019499.webp?v=1770645186566633400-1793093940281406461-186846</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019500.webp?v=1770645187215469000-1793093940282406480-133528</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019501.webp?v=1770645187793359400-1793093940282406480-89848</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019502.webp?v=1770645188429334500-1793093940283406499-152562</picture>
+        <name>Колье из серебра, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5410р</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье без вставок</param>
+        <param name="Размер">38-43</param>
+        <param name="Вес" unit="г">2.0800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: Без вставок; Раздел на сайте: Колье; Подкатегория на сайте: Колье без вставок; Размер: 38-43; Вес: 2.0800</description>
+      </offer>
+      <offer id="8136930" group_id="4591844" available="true">
+        <url>https://sh44.ru/catalog/product/kole-k-5991r-037-rodij</url>
+        <price>3180.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033436.webp?v=1791666005144049100-1793093946374519888-19354</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035959.webp?v=1792789214797868100-1793093947292536954-60982</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035960.webp?v=1792789215587167200-1793093947292536954-57468</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035961.webp?v=1792789216290541400-1793093947293536973-33288</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035962.webp?v=1792789216983736200-1793093947293536973-30606</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035963.webp?v=1792789217678977500-1793093947293536973-33240</picture>
+        <name>Колье из серебра с ониксом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>К-5991р-037</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">1 Оникс Клевер Черный  8*8 0,950Ct</param>
+        <param name="Раздел на сайте">Колье</param>
+        <param name="Подкатегория на сайте">Колье с вставками</param>
+        <param name="Размер">45-50</param>
+        <param name="Вес" unit="г">2.7400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 1 Оникс Клевер Черный  8*8 0,950Ct; Раздел на сайте: Колье; Подкатегория на сайте: Колье с вставками; Размер: 45-50; Вес: 2.7400</description>
+      </offer>
+      <offer id="8167475" group_id="4592951" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-s-krestom-bgch-503-787k-oksid</url>
+        <price>9880.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036431.webp?v=1793786408514624700-1793861430593675508-60760</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036432.webp?v=1793786409176690400-1793861430593675508-30246</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036433.webp?v=1793786409826768600-1793861430594675523-43744</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036434.webp?v=1793786410496093800-1793861430594675523-25972</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036435.webp?v=1793786411096345300-1793861430594675523-19878</picture>
+        <name>Цепь с крестом из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГч-50/3-787к</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Комплекты православные</param>
+        <param name="Размер">65</param>
+        <param name="Вес" unit="г">13.5300</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Комплекты православные; Размер: 65; Вес: 13.5300</description>
+      </offer>
+      <offer id="8167485" group_id="4592953" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-s-krestom-bgch-503-910k-oksid</url>
+        <price>9250.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036440.webp?v=1793786413930730000-1793861430595675539-61556</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036441.webp?v=1793786414592640600-1793861430595675539-32092</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036442.webp?v=1793786415214510000-1793861430596675554-53156</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036443.webp?v=1793786415859175500-1793861430596675554-26410</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036444.webp?v=1793786416550363300-1793861430596675554-31624</picture>
+        <name>Цепь с крестом из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГч-50/3-910к</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Комплекты православные</param>
+        <param name="Размер">55</param>
+        <param name="Вес" unit="г">12.7500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Комплекты православные; Размер: 55; Вес: 12.7500</description>
+      </offer>
+      <offer id="8167501" group_id="4592956" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-s-krestom-bgch-803-703k-oksid</url>
+        <price>20340.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036455.webp?v=1793786422393845200-1793861430600675617-75920</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036456.webp?v=1793786423088466800-1793861430600675617-37030</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036457.webp?v=1793786423771476700-1793861430601675632-59980</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036458.webp?v=1793786424441207800-1793861430601675632-40098</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036459.webp?v=1793786425092603800-1793861430602675647-67828</picture>
+        <name>Цепь с крестом из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГч-80/3-703к</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Комплекты православные</param>
+        <param name="Размер">55</param>
+        <param name="Вес" unit="г">28.8400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Комплекты православные; Размер: 55; Вес: 28.8400</description>
+      </offer>
+      <offer id="8167496" group_id="4592955" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-s-krestom-bgch-703-756k-oksid</url>
+        <price>16350.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036460.webp?v=1793786425262692000-1793861430602675647-65662</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036461.webp?v=1793786425948403300-1793861430602675647-30654</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036462.webp?v=1793786426641971700-1793861430603675663-54800</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036463.webp?v=1793786427284285800-1793861430603675663-57072</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036464.webp?v=1793786427932657900-1793861430603675663-56958</picture>
+        <name>Цепь с крестом из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГч-70/3-756к</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Комплекты православные</param>
+        <param name="Размер">55</param>
+        <param name="Вес" unit="г">22.9400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Комплекты православные; Размер: 55; Вес: 22.9400</description>
+      </offer>
+      <offer id="8102131" group_id="4588263" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-213oks-117-oksid</url>
+        <price>3590.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019796.webp?v=1770645311530913400-1793093940475410077-56024</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022096.webp?v=1770646066741951000-1793093941510429362-58298</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022100.webp?v=1770646068187438600-1793093941513429418-21660</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00022109.webp?v=1770646070988243500-1793093941518429511-35838</picture>
+        <name>Кольцо-печатка православное из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-213окс.-117</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Печатки православные</param>
+        <param name="Размер">18,5</param>
+        <param name="Вес" unit="г">4.2400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Раздел на сайте: Православное; Подкатегория на сайте: Печатки православные; Размер: 18,5; Вес: 4.2400</description>
+      </offer>
+      <offer id="8167491" group_id="4592954" available="true">
+        <url>https://sh44.ru/catalog/product/tsep-s-krestom-bgch-603-085k-oksid</url>
+        <price>11430.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036430.webp?v=1793786408357850900-1793861430592675492-57480</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036436.webp?v=1793786411794741600-1793861430594675523-25334</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036437.webp?v=1793786412444277200-1793861430594675523-46902</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036438.webp?v=1793786413080733000-1793861430595675539-28374</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00036439.webp?v=1793786413767559300-1793861430595675539-57446</picture>
+        <name>Цепь с крестом из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>БГч-60/3-085к</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Комплекты православные</param>
+        <param name="Размер">45</param>
+        <param name="Вес" unit="г">15.6500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Комплекты православные; Размер: 45; Вес: 15.6500</description>
+      </offer>
+      <offer id="8135815" group_id="4591638" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-134oks-100-oksid</url>
+        <price>1670.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033663.webp?v=1786442407424076400-1793093946441521134-35544</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035378.webp?v=1791406838886731600-1793093947063532698-48638</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035379.webp?v=1791406839609476400-1793093947064532717-39112</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035380.webp?v=1791406840317958400-1793093947064532717-24998</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035381.webp?v=1791406841006353700-1793093947064532717-24412</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00035382.webp?v=1791406841693935700-1793093947064532717-24826</picture>
+        <name>Кольцо православное из серебра с фианитом, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-134окс.-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">15 Фианит Круг 2; 1,25 Бесцвет.</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">15</param>
+        <param name="Вес" unit="г">1.6000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: 15 Фианит Круг 2; 1,25 Бесцвет.; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 15; Вес: 1.6000</description>
+      </offer>
+      <offer id="8135686" group_id="4591005" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-022a2z-zolochenie</url>
+        <price>2170.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033827.webp?v=1786788042112491100-1793093946497522175-36782</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034286.webp?v=1788469251515478500-1793093946670525392-25076</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034287.webp?v=1788469252220754900-1793093946671525410-29574</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034288.webp?v=1788469252813725200-1793093946671525410-18784</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034289.webp?v=1788469253500331600-1793093946671525410-24286</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034290.webp?v=1788469254152809200-1793093946671525410-23056</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034291.webp?v=1788469254831171300-1793093946672525429-22124</picture>
+        <name>Кольцо православное из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-022А2з</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">18</param>
+        <param name="Вес" unit="г">2.0600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 18; Вес: 2.0600</description>
+      </offer>
+      <offer id="8135674" group_id="4591002" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-1-022a2oks-oksid</url>
+        <price>2110.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033774.webp?v=1786741210047708400-1793093946481521878-34240</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034292.webp?v=1788469255545430900-1793093946672525429-29812</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034293.webp?v=1788469256162830300-1793093946673525447-18468</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034294.webp?v=1788469256677226800-1793093946673525447-22606</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034295.webp?v=1788469257215600500-1793093946673525447-22390</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034296.webp?v=1788469257793639700-1793093946673525447-22988</picture>
+        <name>Кольцо православное из серебра, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>1-022А2окс.</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">18</param>
+        <param name="Вес" unit="г">2.2300</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: Без вставок; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 18; Вес: 2.2300</description>
+      </offer>
+      <offer id="8136121" group_id="4591697" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-tsk-0033oks-117-oksid</url>
+        <price>3180.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033947.webp?v=1787259609949946100-1793093946544523049-72354</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034312.webp?v=1788469269002058900-1793093946678525540-25352</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034313.webp?v=1788469269642569800-1793093946678525540-21908</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034314.webp?v=1788469270329257500-1793093946678525540-26676</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034315.webp?v=1788469270914990400-1793093946678525540-19688</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00034316.webp?v=1788469271533516800-1793093946679525559-23790</picture>
+        <name>Кольцо православное из серебра с фианитом, оксид</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>ЦК-0033окс.-117</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">оксид</param>
+        <param name="Вставка">9 Фианит Круг 1.5; 1 цв.Черный</param>
+        <param name="Раздел на сайте">Православное</param>
+        <param name="Подкатегория на сайте">Кольца православные</param>
+        <param name="Размер">17</param>
+        <param name="Вес" unit="г">2.4800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: оксид; Вставка: 9 Фианит Круг 1.5; 1 цв.Черный; Раздел на сайте: Православное; Подкатегория на сайте: Кольца православные; Размер: 17; Вес: 2.4800</description>
+      </offer>
+      <offer id="8132502" group_id="4590948" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50201ze-n-zolochenieemal</url>
+        <price>1520.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00028908.webp?v=1782421206127020600-1793093944557486092-24734</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032336.webp?v=1782986424072168700-1793093945921511465-70364</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032337.webp?v=1782986424823438300-1793093945922511484-76326</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032338.webp?v=1782986425503079000-1793093945922511484-44884</picture>
+        <name>Серьги из серебра, золочение/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50201зэ-Н</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">0.9700</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 0.9700</description>
+      </offer>
+      <offer id="8132503" group_id="4590949" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50201ze-k-zolochenieemal</url>
+        <price>1500.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00028909.webp?v=1781125211202523100-1793093944557486092-23992</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032332.webp?v=1782986421238781900-1793093945919511428-52496</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032333.webp?v=1782986421957736600-1793093945920511447-65726</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032334.webp?v=1782986422659624600-1793093945920511447-57852</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032335.webp?v=1782986423331525700-1793093945921511465-50298</picture>
+        <name>Серьги из серебра, золочение/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50201зэ-К</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">0.9500</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 0.9500</description>
+      </offer>
+      <offer id="8119640" group_id="4582705" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50202er-rodijemal</url>
+        <price>1650.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013521.webp?v=1770643562456033800-1793093937950362996-22246</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013522.webp?v=1770643562592035200-1793093937950362996-22076</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013523.webp?v=1770643562796093300-1793093937951363014-60124</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033896.webp?v=1787220017563271600-1793093946525522696-45246</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033897.webp?v=1787220017947966500-1793093946525522696-61716</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00033898.webp?v=1787220018451912000-1793093946525522696-49938</picture>
+        <name>Серьги из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50202эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.0000</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.0000</description>
+      </offer>
+      <offer id="8109408" group_id="4588513" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-5007ez-zolochenieemal</url>
+        <price>2530.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017381.webp?v=1770644408950519900-1793093939343388975-32280</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017382.webp?v=1770644409223880100-1793093939344388994-35666</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017635.webp?v=1770644485884058700-1793093939433390653-97600</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017636.webp?v=1770644486386939800-1793093939434390672-65650</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017637.webp?v=1770644486917633000-1793093939434390672-72178</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017638.webp?v=1770644487461698500-1793093939434390672-74206</picture>
+        <name>Серьги из серебра, золочение/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>5007эз</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.7600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.7600</description>
+      </offer>
+      <offer id="8107788" group_id="4578743" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-2110033-rodij</url>
+        <price>2380.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017391.webp?v=1770644411156710800-1793093939346389031-30420</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017392.webp?v=1770644411431429300-1793093939346389031-34266</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017656.webp?v=1770644496229122400-1793093939444390858-55324</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017657.webp?v=1770644496750947300-1793093939444390858-64294</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017658.webp?v=1770644497253793900-1793093939445390877-53486</picture>
+        <name>Серьги из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>2110033</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.4600</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.4600</description>
+      </offer>
+      <offer id="8119639" group_id="4582704" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50202ez-zolochenieemal</url>
+        <price>1610.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013518.webp?v=1770643562026583700-1793093937950362996-26170</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013519.webp?v=1770643562165469700-1793093937950362996-22780</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013520.webp?v=1770643562373035100-1793093937950362996-60124</picture>
+        <name>Серьги из серебра, золочение/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50202эз</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.0400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.0400</description>
+      </offer>
+      <offer id="8121406" group_id="4583282" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50203ez-zolochenieemal</url>
+        <price>2400.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013526.webp?v=1770643563107471600-1793093937952363033-27396</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013527.webp?v=1770643563244264900-1793093937952363033-24126</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00013528.webp?v=1770643563458863000-1793093937952363033-66162</picture>
+        <name>Серьги из серебра, золочение/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50203эз</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.8400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.8400</description>
+      </offer>
+      <offer id="8102647" group_id="4577266" available="true">
+        <url>https://sh44.ru/catalog/product/koltso-50116r-100-rodij</url>
+        <price>1170.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019943.webp?v=1770645349753003700-1793093940545411382-22046</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017744.webp?v=1770644521641607100-1793093939476391455-35654</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017745.webp?v=1770644521957064200-1793093939476391455-31074</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017746.webp?v=1770644522316099600-1793093939476391455-57610</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017747.webp?v=1770644522664647700-1793093939477391474-45104</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00019942.webp?v=1770645349631922600-1793093940544411363-19474</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00020396.webp?v=1770645500969403400-1793093940772415612-31216</picture>
+        <name>Кольцо из серебра с фианитом, родий</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50116р-100</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий</param>
+        <param name="Вставка">5 Фианит бесцвет. Круг 0,8</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Кольца детские</param>
+        <param name="Размер">15,5</param>
+        <param name="Вес" unit="г">0.7400</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий; Вставка: 5 Фианит бесцвет. Круг 0,8; Раздел на сайте: Детское; Подкатегория на сайте: Кольца детские; Размер: 15,5; Вес: 0.7400</description>
+      </offer>
+      <offer id="8113374" group_id="4580804" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-5001ez-zolochenie</url>
+        <price>1950.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00031935.webp?v=1782162012504296400-1793093945745508192-41048</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00002587.webp?v=1778234402621021900-1793093934508298737-42978</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017659.webp?v=1770644497586882600-1793093939445390877-55356</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017660.webp?v=1770644497928137000-1793093939446390896-59858</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00017661.webp?v=1770644498233790200-1793093939446390896-44076</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00018385.webp?v=1770644795236478200-1793093939709395799-59858</picture>
+        <name>Серьги из серебра, золочение</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>5001эз</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">золочение</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.4800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: золочение; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.4800</description>
+      </offer>
+      <offer id="8119641" group_id="4587488" available="true">
+        <url>https://sh44.ru/catalog/product/sergi-50207er-rodijemal</url>
+        <price>2210.00</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00014365.webp?v=1770643674953067900-1793093938246368517-20976</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00014366.webp?v=1770643675092545600-1793093938246368517-22298</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032339.webp?v=1782986426244413300-1793093945923511503-81110</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032340.webp?v=1782986426964365300-1793093945924511521-72374</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032341.webp?v=1782986427668054100-1793093945925511540-54704</picture>
+        <picture>https://sh44.ru/media/shop/product/images_fixed/00032342.webp?v=1782986428375496200-1793093945926511558-53128</picture>
+        <name>Серьги из серебра, родий/эмаль</name>
+        <vendor>Серебряный Дом</vendor>
+        <vendorCode>50207эр</vendorCode>
+        <param name="Материал">Серебро Ag 925</param>
+        <param name="Проба">925</param>
+        <param name="Покрытие">родий/эмаль</param>
+        <param name="Вставка">Без вставок</param>
+        <param name="Раздел на сайте">Детское</param>
+        <param name="Подкатегория на сайте">Серьги детские</param>
+        <param name="Вес" unit="г">1.4800</param>
+        <description>Материал: Серебро Ag 925; Проба: 925; Покрытие: родий/эмаль; Вставка: Без вставок; Раздел на сайте: Детское; Подкатегория на сайте: Серьги детские; Вес: 1.4800</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
