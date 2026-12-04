@@ -1,0 +1,6 @@
+{
+  "methods": [
+    {"checkout": true, "id": 1, "title": "Курьером по Москве", "type": "delivery", "price": 0, "priceLabel": "Бесплатно от 5 000 ₽; для меньшей суммы — по согласованию"},
+    {"checkout": true, "id": 2, "title": "СДЭК по России", "type": "delivery", "price": 0, "priceLabel": "Стоимость рассчитывается отдельно"}
+  ]
+}
