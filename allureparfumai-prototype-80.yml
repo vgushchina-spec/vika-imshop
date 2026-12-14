@@ -1,0 +1,816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-14T12:01:01+03:00">
+  <shop>
+    <name>AllureParfum</name>
+    <company>AllureParfum</company>
+    <url>https://allureparfum.ru</url>
+    <platform>BSM/Yandex/Market</platform>
+    <version>3.4.13</version>
+    <categories>
+      <category id="1">Женская парфюмерия</category>
+      <category id="16" parentId="1">Acqua di Parma</category>
+      <category id="14" parentId="1">Agent Provocateur</category>
+      <category id="25" parentId="1">Alexander McQueen</category>
+      <category id="27" parentId="1">Alexandre J</category>
+      <category id="34" parentId="1">Angel Schlesser</category>
+      <category id="38" parentId="1">Anne Fontaine</category>
+      <category id="39" parentId="1">Annick Goutal</category>
+      <category id="41" parentId="1">Aquolina</category>
+      <category id="44" parentId="1">Armand Basi</category>
+      <category id="46" parentId="1">Armani</category>
+      <category id="49" parentId="1">Baldinini</category>
+      <category id="50" parentId="1">Balenciaga</category>
+      <category id="52" parentId="1">Balmain</category>
+      <category id="54" parentId="1">Banana Republic</category>
+      <category id="55" parentId="1">Bebe</category>
+      <category id="57" parentId="1">Beyonce</category>
+      <category id="61" parentId="1">Bill Blass</category>
+      <category id="62" parentId="1">Blumarine</category>
+      <category id="67" parentId="1">Bottega Veneta</category>
+      <category id="69" parentId="1">Boucheron</category>
+      <category id="71" parentId="1">Britney Spears</category>
+      <category id="72" parentId="1">Bruno Banani</category>
+      <category id="74" parentId="1">Burberry</category>
+      <category id="107" parentId="1">Calvin Klein</category>
+      <category id="87" parentId="1">Carla Fracci</category>
+      <category id="88" parentId="1">Carolina Herrera</category>
+      <category id="90" parentId="1">Cartier</category>
+      <category id="93" parentId="1">Cathy Guetta</category>
+      <category id="94" parentId="1">Cerruti</category>
+      <category id="96" parentId="1">Cesare Paciotti</category>
+      <category id="97" parentId="1">Chanel</category>
+      <category id="99" parentId="1">Chantal Thomass</category>
+      <category id="101" parentId="1">Chloe</category>
+      <category id="102" parentId="1">Chopard</category>
+      <category id="82" parentId="1">Christian Dior</category>
+      <category id="106" parentId="1">Christina Aguilera</category>
+      <category id="109" parentId="1">Clarins</category>
+      <category id="110" parentId="1">Clinique</category>
+      <category id="112" parentId="1">Coach</category>
+      <category id="115" parentId="1">Costume National</category>
+      <category id="116" parentId="1">Courreges</category>
+      <category id="119" parentId="1">Creed</category>
+      <category id="130" parentId="1">Diesel</category>
+      <category id="132" parentId="1">Diptyque</category>
+      <category id="121" parentId="1">Dolce and Gabbana</category>
+      <category id="123" parentId="1">Donna Karan</category>
+      <category id="135" parentId="1">Dsquared</category>
+      <category id="142" parentId="1">Elie Saab</category>
+      <category id="138" parentId="1">Elizabeth Arden</category>
+      <category id="141" parentId="1">Elizabeth Taylor</category>
+      <category id="143" parentId="1">Ella Mikao</category>
+      <category id="145" parentId="1">Ellen Tracy</category>
+      <category id="146" parentId="1">Emilio Pucci</category>
+      <category id="147" parentId="1">Escada</category>
+      <category id="151" parentId="1">Escentric Molecules</category>
+      <category id="139" parentId="1">Estée Lauder</category>
+      <category id="162" parentId="1">Faconnable</category>
+      <category id="137" parentId="1">S.T. Dupont</category>
+      <category id="2">Мужская парфюмерия</category>
+      <category id="23" parentId="2">Adidas</category>
+      <category id="24" parentId="2">Alfred Dunhill</category>
+      <category id="30" parentId="2">Alfred Sung</category>
+      <category id="32" parentId="2">Amouage</category>
+      <category id="37" parentId="2">Annayake</category>
+      <category id="19" parentId="2">Antonio Banderas</category>
+      <category id="43" parentId="2">Aramis</category>
+      <category id="56" parentId="2">Bentley</category>
+      <category id="63" parentId="2">Bogart</category>
+      <category id="76" parentId="2">Bvlgari</category>
+      <category id="79" parentId="2">Byblos</category>
+      <category id="81" parentId="2">Byredo</category>
+      <category id="84" parentId="2">Cacharel</category>
+      <category id="86" parentId="2">Canali</category>
+      <category id="105" parentId="2">Christian Lacroix</category>
+      <category id="113" parentId="2">Comme des Garcons</category>
+      <category id="118" parentId="2">Courvoisier</category>
+      <category id="126" parentId="2">David Beckham</category>
+      <category id="128" parentId="2">Davidoff</category>
+      <category id="154" parentId="2">Esprit</category>
+      <category id="157" parentId="2">Etro</category>
+      <category id="65" parentId="2">Hugo Boss</category>
+    </categories>
+    <offers>
+      <offer id="675" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/agent-provocateur/eau-emotionnelle.html?el=675</url>
+        <price>7670</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>14</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/7bd/7bda0908218466fec07101324778b765.jpg</picture>
+        <name>Agent Provocateur - Eau Emotionnelle (100мл - 7670руб)</name>
+        <vendor>Agent Provocateur</vendor>
+      </offer>
+      <offer id="682" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/antonio-banderas/blue-seduction-for-men.html?el=682</url>
+        <price>3105</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>19</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/806/806c22c18b2c6e7d94106c114f87718b.jpg</picture>
+        <name>Antonio Banderas - Blue Seduction for Men (100мл - 3105руб)</name>
+        <vendor>Antonio Banderas</vendor>
+      </offer>
+      <offer id="693" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/alfred-dunhill/dunhill-black.html?el=693</url>
+        <price>5635</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>24</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/cda/cdac9ef2a11b443eb607f7cbfd8e6f1e.jpg</picture>
+        <name>Alfred Dunhill - Dunhill Black (100мл - 5635руб)</name>
+        <vendor>Alfred Dunhill</vendor>
+      </offer>
+      <offer id="732" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/acqua-di-parma/acqua-di-parma-colonia.html?el=732</url>
+        <price>10065</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>16</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/390/39048c3153e237c7c6345412313a8dca.jpg</picture>
+        <name>Acqua di Parma - Colonia (50мл - 10065руб)</name>
+        <vendor>Acqua di Parma</vendor>
+      </offer>
+      <offer id="765" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/adidas/adidas-ice-dive.html?el=765</url>
+        <price>1825</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>23</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/825/825fa8778bbcf74b363da0c9cbfc5488.jpg</picture>
+        <name>Adidas - Ice Dive (100мл - 1825руб)</name>
+        <vendor>Adidas</vendor>
+      </offer>
+      <offer id="843" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/alexandre-j/morning-muscs.html?el=843</url>
+        <price>7695</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>27</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/cf7/cf7d7f187572a313d115c3e0dee35141.jpg</picture>
+        <name>Alexandre J - Morning Muscs (100мл - 7695руб)</name>
+        <vendor>Alexandre J</vendor>
+      </offer>
+      <offer id="862" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/alfred-sung/hei.html?el=862</url>
+        <price>3760</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>30</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/6e0/6e0383fd737853e498ba76584700554c.jpg</picture>
+        <name>Alfred Sung - Hei (100мл - 3760руб)</name>
+        <vendor>Alfred Sung</vendor>
+      </offer>
+      <offer id="884" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/amouage/dia-pour-homme.html?el=884</url>
+        <price>28590</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>32</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/c0d/c0dd6d528f0163d3083333f85469594a.jpg</picture>
+        <name>Amouage - Dia pour Homme (100мл - 28590руб)</name>
+        <vendor>Amouage</vendor>
+      </offer>
+      <offer id="58556" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/alexander-mcqueen/kingdom.html?el=58556</url>
+        <price>4145</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>25</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/465/46518c677375c79ceb1253bf7e81784d.jpg</picture>
+        <name>Alexander McQueen - Kingdom (5мл - 4145руб)</name>
+        <vendor>Alexander McQueen</vendor>
+      </offer>
+      <offer id="918" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/angel-schlesser/angel-schlesser-femme.html?el=918</url>
+        <price>3155</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>34</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/75a/75aa7c5eb95ffec48329efd6795154d2.jpg</picture>
+        <name>Angel Schlesser - Angel Schlesser Femme (100мл - 3155руб)</name>
+        <vendor>Angel Schlesser</vendor>
+      </offer>
+      <offer id="963" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/annayake/annayake-pour-lui.html?el=963</url>
+        <price>6820</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>37</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/a25/a2577c2eb2bd34f0224a7088a839bcc6.jpg</picture>
+        <name>Annayake - Pour Lui (100мл - 6820руб)</name>
+        <vendor>Annayake</vendor>
+      </offer>
+      <offer id="1002" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/aquolina/pink-sugar.html?el=1002</url>
+        <price>3385</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>41</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/90e/90edad0bd5b7aae4bd575dc17ee1e5dd.jpg</picture>
+        <name>Aquolina - Pink Sugar (50мл - 3385руб)</name>
+        <vendor>Aquolina</vendor>
+      </offer>
+      <offer id="1015" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/aramis/devin.html?el=1015</url>
+        <price>19485</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>43</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/f5f/f5fdfe0f099e0f8f8a2e5cf4d6c3c22e.jpg</picture>
+        <name>Aramis - Devin (100мл - 19485руб)</name>
+        <vendor>Aramis</vendor>
+      </offer>
+      <offer id="1037" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/armand-basi/in-red.html?el=1037</url>
+        <price>3330</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>44</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/3d1/3d176959372694f08b6a3506e638941e.jpg</picture>
+        <name>Armand Basi - In Red (30мл - 3330руб)</name>
+        <vendor>Armand Basi</vendor>
+      </offer>
+      <offer id="1061" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/armani/acqua-di-gioia.html?el=1061</url>
+        <price>10405</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>46</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/809/809e32205e03adcee45ad61b9b9215ec.jpg</picture>
+        <name>Giorgio Armani - Acqua di Gioia (50мл - 10405руб)</name>
+        <vendor>Giorgio Armani</vendor>
+      </offer>
+      <offer id="60907" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/annick-goutal/eau-d-hadrien.html?el=60907</url>
+        <price>395</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>39</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/e0b/vjdcy3vbxvld9jgau2h5hh5r4rhxzqg6.jpg</picture>
+        <name>Goutal - Eau d'Hadrien (1мл - 395руб)</name>
+        <vendor>Goutal</vendor>
+      </offer>
+      <offer id="312056" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/anne-fontaine/la-collection-soie.html?el=312056</url>
+        <price>580</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>38</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/4ce/wvgx0ruk3sedhf8r4drxj8qyyztvush8.jpg</picture>
+        <name>Anne Fontaine - La Collection Soie (10мл - 580руб)</name>
+        <vendor>Anne Fontaine</vendor>
+      </offer>
+      <offer id="1197" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/baldinini/baldinini.html?el=1197</url>
+        <price>9405</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>49</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/52f/52f715175cd610c674fee91f0264ff1e.jpg</picture>
+        <name>Baldinini - Baldinini (40мл - 9405руб)</name>
+        <vendor>Baldinini</vendor>
+      </offer>
+      <offer id="1224" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/balenciaga/florabotanica.html?el=1224</url>
+        <price>79415</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>50</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/ec3/ec3824f01e6b185e048f1234268ea297.jpg</picture>
+        <name>Balenciaga - Florabotanica (100мл - 79415руб)</name>
+        <vendor>Balenciaga</vendor>
+      </offer>
+      <offer id="1241" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/balmain/extatic-eau-de-toilette.html?el=1241</url>
+        <price>4770</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>52</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/1f9/1f90911bc6a2c70e0f1484d86a5fdbeb.jpg</picture>
+        <name>Balmain - Extatic Eau de Toilette (90мл - 4770руб)</name>
+        <vendor>Balmain</vendor>
+      </offer>
+      <offer id="1245" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/banana-republic/alabaster.html?el=1245</url>
+        <price>3040</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>54</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/f05/f05eb2ebae3c59ce4fc44e13bb63c5c0.jpg</picture>
+        <name>Banana Republic - Alabaster  (100мл - 3040руб)</name>
+        <vendor>Banana Republic</vendor>
+      </offer>
+      <offer id="1297" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/bebe/bebe.html?el=1297</url>
+        <price>6545</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>55</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/cf2/cf25d499b7104d1d9ce6dd63dc1c0039.jpg</picture>
+        <name>Bebe - Bebe (100мл - 6545руб)</name>
+        <vendor>Bebe</vendor>
+      </offer>
+      <offer id="1302" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/bentley/bentley-for-men.html?el=1302</url>
+        <price>4095</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>56</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/885/88575a8764700065fa0e556fc4754283.jpg</picture>
+        <name>Bentley - For Men (100мл - 4095руб)</name>
+        <vendor>Bentley</vendor>
+      </offer>
+      <offer id="1305" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/beyonce/pulse-nyc.html?el=1305</url>
+        <price>14870</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>57</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/180/1809f489dbd73e612a3c9673500444a7.jpg</picture>
+        <name>Beyonce - Pulse NYC   (100мл - 14870руб)</name>
+        <vendor>Beyonce</vendor>
+      </offer>
+      <offer id="1342" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/bill-blass/red.html?el=1342</url>
+        <price>2100</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>61</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/b3c/b3c450d16e5c17aba2a7cde14840205f.jpg</picture>
+        <name>Bill Blass - Red (40мл - 2100руб)</name>
+        <vendor>Bill Blass</vendor>
+      </offer>
+      <offer id="1372" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/blumarine/bellissima-parfum-intense.html?el=1372</url>
+        <price>26705</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>62</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/44e/44ed2c0b355e606e5285d609e09731bc.jpg</picture>
+        <name>Blumarine - Bellissima Parfum Intense (100мл - 26705руб)</name>
+        <vendor>Blumarine</vendor>
+      </offer>
+      <offer id="1386" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/bogart/arabian-nights.html?el=1386</url>
+        <price>2625</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>63</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/8db/8dbfea91368402ffa173df0ec0a25435.jpg</picture>
+        <name>Bogart - Arabian Nights (100мл - 2625руб)</name>
+        <vendor>Bogart</vendor>
+      </offer>
+      <offer id="1408" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/hugo-boss/baldessarini-strictly-private.html?el=1408</url>
+        <price>29955</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>65</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/66c/66ca23134ff2e3e72d865d274e02a1ff.jpg</picture>
+        <name>Hugo Boss - Baldessarini Strictly Private (90мл - 29955руб)</name>
+        <vendor>Hugo Boss</vendor>
+      </offer>
+      <offer id="1535" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/bottega-veneta/bottega-veneta.html?el=1535</url>
+        <price>41020</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>67</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/0b9/0b97ebce3724649bf4e80bc8c881268a.jpg</picture>
+        <name>Bottega Veneta - Bottega Veneta (75мл - 41020руб)</name>
+        <vendor>Bottega Veneta</vendor>
+      </offer>
+      <offer id="1548" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/boucheron/boucheron.html?el=1548</url>
+        <price>4150</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>69</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/501/5012b05c7735cf587357b56fd2c0c2d5.jpg</picture>
+        <name>Boucheron - Boucheron (100мл - 4150руб)</name>
+        <vendor>Boucheron</vendor>
+      </offer>
+      <offer id="1577" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/britney-spears/believe.html?el=1577</url>
+        <price>3630</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>71</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/828/8280e51ba0f9f90dfed19e0eec866858.png</picture>
+        <name>Britney Spears - Believe (100мл - 3630руб)</name>
+        <vendor>Britney Spears</vendor>
+      </offer>
+      <offer id="1624" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/burberry/body.html?el=1624</url>
+        <price>33275</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>74</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/6ea/6eaf0c0129c790ab864696f3d373a55a.jpg</picture>
+        <name>Burberry - Body (85мл - 33275руб)</name>
+        <vendor>Burberry</vendor>
+      </offer>
+      <offer id="192534" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/bruno-banani/pure-woman.html?el=192534</url>
+        <price>3170</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>72</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/3ec/3ec377f108009a63ac230e3d036b8560.jpg</picture>
+        <name>Bruno Banani - Pure Woman (30мл - 3170руб)</name>
+        <vendor>Bruno Banani</vendor>
+      </offer>
+      <offer id="1719" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/bvlgari/aqva-amara.html?el=1719</url>
+        <price>23360</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>76</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/554/554073338253deda5071558bbd5e8546.jpg</picture>
+        <name>Bvlgari - Aqva Amara (50мл - 23360руб)</name>
+        <vendor>Bvlgari</vendor>
+      </offer>
+      <offer id="1807" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/byredo/m-mink.html?el=1807</url>
+        <price>35415</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>81</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/3ad/3ad519d565f8c232377f4f4d6e96bb79.jpg</picture>
+        <name>Byredo - M/Mink (100мл - 35415руб)</name>
+        <vendor>Byredo</vendor>
+      </offer>
+      <offer id="1809" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/christian-dior/addict-eau-de-toilette.html?el=1809</url>
+        <price>14760</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>82</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/ade/ade5d613cdc9203061fd9b4ef2e75e67.jpg</picture>
+        <name>Christian Dior - Addict Eau de Toilette (50мл - 14760руб)</name>
+        <vendor>Christian Dior</vendor>
+      </offer>
+      <offer id="178661" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/byblos/byblos-man.html?el=178661</url>
+        <price>8895</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>79</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/e22/e22c5c74545f54d3e365025e4406312b.jpg</picture>
+        <name>Byblos - Man (100мл - 8895руб)</name>
+        <vendor>Byblos</vendor>
+      </offer>
+      <offer id="1950" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/cacharel/amor-pour-homme.html?el=1950</url>
+        <price>7480</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>84</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/481/481da793c5d72fc13b9393c396c65dad.jpg</picture>
+        <name>Cacharel - Amor pour Homme (75мл - 7480руб)</name>
+        <vendor>Cacharel</vendor>
+      </offer>
+      <offer id="2035" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/canali/canali-style.html?el=2035</url>
+        <price>16785</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>86</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/106/106c8807276bdcdf1938aead7a0a3740.jpg</picture>
+        <name>Canali - Style (50мл - 16785руб)</name>
+        <vendor>Canali</vendor>
+      </offer>
+      <offer id="2040" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/carla-fracci/carla-fracci.html?el=2040</url>
+        <price>18750</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>87</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/709/709e8585188bc51b265d412676b8c8a7.jpg</picture>
+        <name>Carla Fracci - Carla Fracci  (30мл - 18750руб)</name>
+        <vendor>Carla Fracci</vendor>
+      </offer>
+      <offer id="2065" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/carolina-herrera/212.html?el=2065</url>
+        <price>4140</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>88</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/fd0/fd08b135e4b4d5ef7fffd17905af6423.jpg</picture>
+        <name>Carolina Herrera - 212 (30мл - 4140руб)</name>
+        <vendor>Carolina Herrera</vendor>
+      </offer>
+      <offer id="2134" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/cartier/baiser-vole.html?el=2134</url>
+        <price>9570</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>90</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/446/44681b1bb3e04c222c9a74171e5e9e4b.jpg</picture>
+        <name>Cartier - Baiser Vole (100мл - 9570руб)</name>
+        <vendor>Cartier</vendor>
+      </offer>
+      <offer id="2216" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/cerruti/1881.html?el=2216</url>
+        <price>2565</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>94</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/8d2/8d2ac0c8043d2dda75a4f52fbfcf86e3.jpg</picture>
+        <name>Cerruti - 1881 (30мл - 2565руб)</name>
+        <vendor>Cerruti</vendor>
+      </offer>
+      <offer id="109101" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/cathy-guetta/ibiza-femme.html?el=109101</url>
+        <price>250</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>93</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/b61/b614cf7de33b1bf06937a3f119d6e0ca.jpg</picture>
+        <name>Cathy Guetta - Ibiza Femme (винтаж) (1мл - 250руб)</name>
+        <vendor>Cathy Guetta</vendor>
+      </offer>
+      <offer id="2256" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/chanel/allure.html?el=2256</url>
+        <price>12195</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>97</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/dec/dec54b88a89ab7db475398c034ac10f3.jpg</picture>
+        <name>Chanel - Allure (35мл - 12195руб)</name>
+        <vendor>Chanel</vendor>
+      </offer>
+      <offer id="2374" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/chloe/chloe-eau-de-parfum-intense.html?el=2374</url>
+        <price>16900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>101</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/d65/d65428658bc791b008550b9e4cfa7029.jpg</picture>
+        <name>Chloe - Eau de Parfum Intense (75мл - 16900руб)</name>
+        <vendor>Chloe</vendor>
+      </offer>
+      <offer id="2420" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/chopard/casmir.html?el=2420</url>
+        <price>3280</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>102</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/c50/c507c423a1f59ec0fccec0544ba4ac0b.jpg</picture>
+        <name>Chopard - Casmir (100мл - 3280руб)</name>
+        <vendor>Chopard</vendor>
+      </offer>
+      <offer id="2466" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/christina-aguilera/secret-potion.html?el=2466</url>
+        <price>2485</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>106</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/a30/a30aaa22e4760d9e92e136050ebe7e31.jpg</picture>
+        <name>Christina Aguilera - Secret Potion (50мл - 2485руб)</name>
+        <vendor>Christina Aguilera</vendor>
+      </offer>
+      <offer id="14404" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/christian-lacroix/bazar-pour-homme.html?el=14404</url>
+        <price>26705</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>105</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/92d/92d7ee6ef0c98b23ff188dc1428d250c.jpg</picture>
+        <name>Christian Lacroix - Bazar pour Homme (100мл - 26705руб)</name>
+        <vendor>Christian Lacroix</vendor>
+      </offer>
+      <offer id="55307" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/cesare-paciotti/cesare-paciotti-for-her.html?el=55307</url>
+        <price>3685</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>96</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/14e/14e248ec25741090130fc283b6e08e80.jpg</picture>
+        <name>Cesare Paciotti - Cesare Paciotti For Her (100мл - 3685руб)</name>
+        <vendor>Cesare Paciotti</vendor>
+      </offer>
+      <offer id="110499" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/chantal-thomass/chantal-thomass.html?el=110499</url>
+        <price>7480</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>99</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/f39/f39ec364cf55866589df8b03d2aa255b.jpg</picture>
+        <name>Chantal Thomass - Chantal Thomass (100мл - 7480руб)</name>
+        <vendor>Chantal Thomass</vendor>
+      </offer>
+      <offer id="2473" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/calvin-klein/beauty.html?el=2473</url>
+        <price>2990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>107</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/66a/66a0375a9aaf0d796817346caeb85f3a.jpg</picture>
+        <name>Calvin Klein - Beauty (50мл - 2990руб)</name>
+        <vendor>Calvin Klein</vendor>
+      </offer>
+      <offer id="2627" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/clarins/par-amour-clarins.html?el=2627</url>
+        <price>5630</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>109</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/d64/d64503211bcf5d2be1a1cce179c827f2.jpg</picture>
+        <name>Clarins - Par Amour Clarins (50мл - 5630руб)</name>
+        <vendor>Clarins</vendor>
+      </offer>
+      <offer id="2634" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/clinique/happy.html?el=2634</url>
+        <price>2575</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>110</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/a86/a86c1d69b90ae887d162219c510e2147.jpg</picture>
+        <name>Clinique - Happy (30мл - 2575руб)</name>
+        <vendor>Clinique</vendor>
+      </offer>
+      <offer id="2653" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/coach/coach-eau-de-toilette.html?el=2653</url>
+        <price>4850</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>112</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/bbe/bbea0a1de58ef5758edc685a4b1c6f80.jpg</picture>
+        <name>Coach - Coach Eau de Toilette (50мл - 4850руб)</name>
+        <vendor>Coach</vendor>
+      </offer>
+      <offer id="2658" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/comme-des-garcons/8-88.html?el=2658</url>
+        <price>20710</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>113</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/c13/c134c028dc5be78436d616120f363e0a.jpg</picture>
+        <name>Comme des Garcons - 8 88 (50мл - 20710руб)</name>
+        <vendor>Comme des Garcons</vendor>
+      </offer>
+      <offer id="2739" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/courreges/eau-de-courreges.html?el=2739</url>
+        <price>20025</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>116</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/950/9506603e5b2cf9163898820edd33949b.jpg</picture>
+        <name>Courreges - Eau de Courreges (50мл - 20025руб)</name>
+        <vendor>Courreges</vendor>
+      </offer>
+      <offer id="2749" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/creed/love-in-white.html?el=2749</url>
+        <price>27425</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>119</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/08b/08ba72ac388e58676c14c43edd2f7fc5.jpg</picture>
+        <name>Creed - Love in White (75мл - 27425руб)</name>
+        <vendor>Creed</vendor>
+      </offer>
+      <offer id="2756" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/dolce-and-gabbana/by-pour-femme.html?el=2756</url>
+        <price>45135</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>121</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/ca4/ca417d17203f3dcf1009a4acee4499d5.jpg</picture>
+        <name>Dolce and Gabbana - By Pour Femme (50мл - 45135руб)</name>
+        <vendor>Dolce and Gabbana</vendor>
+      </offer>
+      <offer id="2854" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/donna-karan/be-delicious.html?el=2854</url>
+        <price>5630</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>123</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/5a5/zi9sdki086dq9vkfsdy9efw5eo9ll7rd.jpg</picture>
+        <name>Donna Karan - Be Delicious (50мл - 5630руб)</name>
+        <vendor>Donna Karan</vendor>
+      </offer>
+      <offer id="17259" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/courvoisier/ledition-imperiale.html?el=17259</url>
+        <price>10840</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>118</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/5ae/5ae16fc51e6c1999da9690ca84b7835d.jpg</picture>
+        <name>Courvoisier - L’edition Imperiale (125мл - 10840руб)</name>
+        <vendor>Courvoisier</vendor>
+      </offer>
+      <offer id="55371" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/costume-national/scent-gloss.html?el=55371</url>
+        <price>8210</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>115</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/e19/e1956b2f13df5897a30be27b273fe58b.jpg</picture>
+        <name>Costume National - Scent Gloss (50мл - 8210руб)</name>
+        <vendor>Costume National</vendor>
+      </offer>
+      <offer id="2969" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/david-beckham/signature-story-for-him.html?el=2969</url>
+        <price>13515</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>126</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/f8e/f8e3f3c412166580f3337435ba46f11c.jpg</picture>
+        <name>David Beckham - Signature Story for Him (75мл - 13515руб)</name>
+        <vendor>David Beckham</vendor>
+      </offer>
+      <offer id="2979" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/davidoff/champion.html?el=2979</url>
+        <price>2630</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>128</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/c81/c819a7c480dc64e0c2fd07457d2b1f62.jpg</picture>
+        <name>Davidoff - Champion (90мл - 2630руб)</name>
+        <vendor>Davidoff</vendor>
+      </offer>
+      <offer id="3063" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/diesel/zero-plus-feminine.html?el=3063</url>
+        <price>3260</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>130</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/084/084c53c7dad61abe6ffe0ae38f5c05f3.jpg</picture>
+        <name>Diesel - Zero Plus Feminine (75мл - 3260руб)</name>
+        <vendor>Diesel</vendor>
+      </offer>
+      <offer id="3079" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/diptyque/do-son.html?el=3079</url>
+        <price>18130</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>132</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/a54/a54e3d4c9958632d3ea304b4c5936ec1.jpg</picture>
+        <name>Diptyque - Do Son (100мл - 18130руб)</name>
+        <vendor>Diptyque</vendor>
+      </offer>
+      <offer id="3090" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/dsquared/potion-for-women.html?el=3090</url>
+        <price>17395</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>135</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/553/553a05f0ba8b5282533e9c4d35462809.png</picture>
+        <name>Dsquared - Potion for Women (100мл - 17395руб)</name>
+        <vendor>Dsquared</vendor>
+      </offer>
+      <offer id="3120" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/s-t-dupont/intense-pour-femme.html?el=3120</url>
+        <price>8220</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>137</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/e8a/e8a02748cd90b6c16aa03b779fcc884d.jpg</picture>
+        <name>S.T. Dupont - Intense Pour Femme (50мл - 8220руб)</name>
+        <vendor>S.T. Dupont</vendor>
+      </offer>
+      <offer id="3177" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/elizabeth-arden/5th-avenue.html?el=3177</url>
+        <price>2085</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>138</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/5cf/5cfde2f9d59fb838c1bc85d5127e7bf1.png</picture>
+        <name>Elizabeth Arden - 5th Avenue (30мл - 2085руб)</name>
+        <vendor>Elizabeth Arden</vendor>
+      </offer>
+      <offer id="70395" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/est-e-lauder/amber-mystique.html?el=70395</url>
+        <price>550</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>139</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/317/3176015c186d9dbc0f3d6a50956e6e31.jpg</picture>
+        <name>Estee Lauder - Amber Mystique (1мл - 550руб)</name>
+        <vendor>Estee Lauder</vendor>
+      </offer>
+      <offer id="3339" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/elizabeth-taylor/white-diamonds.html?el=3339</url>
+        <price>3790</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>141</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/e37/e3730e1e89642e264e7946731481e9d9.jpg</picture>
+        <name>Elizabeth Taylor - White Diamonds (100мл - 3790руб)</name>
+        <vendor>Elizabeth Taylor</vendor>
+      </offer>
+      <offer id="3352" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/elie-saab/elie-saab-le-parfum.html?el=3352</url>
+        <price>6035</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>142</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/250/250e75d4baed52ff13e332c9517bc3dc.jpg</picture>
+        <name>Elie Saab - Le Parfum (90мл - 6035руб)</name>
+        <vendor>Elie Saab</vendor>
+      </offer>
+      <offer id="3365" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/ella-mikao/yujin-floa.html?el=3365</url>
+        <price>14600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>143</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/6cf/6cf06e62457934e27d7dc6c4e43be68a.jpg</picture>
+        <name>Ella Mikao - Yujin Floa (100мл - 14600руб)</name>
+        <vendor>Ella Mikao</vendor>
+      </offer>
+      <offer id="3373" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/ellen-tracy/ellen-tracy.html?el=3373</url>
+        <price>4910</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>145</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/e50/e5044442bf8a890ddfb3363554fe5942.jpg</picture>
+        <name>Ellen Tracy - Ellen Tracy (100мл - 4910руб)</name>
+        <vendor>Ellen Tracy</vendor>
+      </offer>
+      <offer id="3392" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/emilio-pucci/miss-pucci.html?el=3392</url>
+        <price>5525</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>146</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/9a8/9a81bcfe3ebc6295c167f5e38086dcd2.jpeg</picture>
+        <name>Emilio Pucci - Miss Pucci (30мл - 5525руб)</name>
+        <vendor>Emilio Pucci</vendor>
+      </offer>
+      <offer id="3421" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/escada/absolutely-me.html?el=3421</url>
+        <price>31955</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>147</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/bc2/bc24551179ab208df1f9752895161fc2.jpg</picture>
+        <name>Escada - Absolutely Me (75мл - 31955руб)</name>
+        <vendor>Escada</vendor>
+      </offer>
+      <offer id="3523" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/escentric-molecules/intelligence-fantasy.html?el=3523</url>
+        <price>27935</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>151</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/d88/d88967b9c2fc2da9d3b9856368a80ae4.jpg</picture>
+        <name>Escentric Molecules - The Beautiful Mind Series Intelligence &amp; Fantasy (100мл - 27935руб)</name>
+        <vendor>Escentric Molecules</vendor>
+      </offer>
+      <offer id="3549" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/esprit/imagine-for-him.html?el=3549</url>
+        <price>1210</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>154</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/0f6/0f6b52a18528acefae26f597708085f9.png</picture>
+        <name>Esprit - Imagine for Him (50мл - 1210руб)</name>
+        <vendor>Esprit</vendor>
+      </offer>
+      <offer id="3556" available="true">
+        <url>https://allureparfum.ru/katalog/muzhskaya-parfyumeriya/etro/ambra.html?el=3556</url>
+        <price>7480</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>157</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/eb4/eb4e31c683428417bf5f357afd4d5c05.png</picture>
+        <name>Etro - Ambra (100мл - 7480руб)</name>
+        <vendor>Etro</vendor>
+      </offer>
+      <offer id="3614" available="true">
+        <url>https://allureparfum.ru/katalog/zhenskaya-parfyumeriya/faconnable/face-a-face-pour-femme.html?el=3614</url>
+        <price>4910</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>162</categoryId>
+        <picture>https://allureparfum.ru/upload/iblock/3f5/3f533d2f26686075849405bec7f38b85.jpg</picture>
+        <name>Faconnable - Face a Face pour Femme (100мл - 4910руб)</name>
+        <vendor>Faconnable</vendor>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
